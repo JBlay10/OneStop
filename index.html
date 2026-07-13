@@ -38,9 +38,14 @@
                 </div>
 
             </div>
+            <div class="row">
+                <div class="twelve columns">
+                    <span id="formError" class="error-text"></span>
+                </div>
+            </div>
             <div class="row" id="currentCityBox">
-                <div class="one-half column category" class="top-right" id="weather"> 
-                        <h4>Weather:</h4>                     
+                <div class="one-half column category" class="top-right" id="weather">
+                        <h4>Weather: <button id="unitToggle" type="button" class="unit-toggle">Switch to °C</button></h4>
                         <!--work on population after click changes look of page-->
                     <img class="u-max-full-width" id="weatherPhoto" src="./Images/field-stock.jpg">
                     <div class="top-right">
@@ -50,8 +55,8 @@
                     </div>
                     <!-- <div id="moreInfo">More Info</div> -->
                 </div>
-            
-                <div class="one-half column" id="gas"> 
+
+                <div class="one-half column" id="gas">
                         <h4>State Avg Gas $:</h4>
                         <img class="u-max-full-width" id="gasPhoto" src="./Images/gas-stock.jpg">
                         <div class="top-left">
@@ -106,13 +111,14 @@
                 <div class="three columns" id="past">
                 <h4><span>Previous Searches:</span></h4>
                 <br>
-                <span  id="pastSearch"></span>
+                <ul id="pastSearch" class="past-list"></ul>
                 <button id="clearSearch" class="button-primary" type="submit" >Clear history</button>
                 </div>
             </div>
             </div>
         </div>
-        <script src="assets/script.js" async defer></script>
         <script src="https://code.jquery.com/jquery-3.6.1.js"></script>
+        <script src="assets/config.js"></script>
+        <script src="assets/script.js"></script>
     </body>
 </html>

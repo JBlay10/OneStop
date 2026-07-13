@@ -4,8 +4,8 @@
 
 ## About the code
 <br>
-<p>needs more descprion when page is complete</p>
-<p>User is presented with a input HTML element and drop down selector, after the search button is clicked the javascript function with begin to run. The function will pull the input data and save them to the local stoage after being set to pre declaired variable, putting the user input into the API's to pull the current and future weather, the average gas price. Soon coming feature is to also see local hotels and restraunts.</p>
+<p>The user enters a city and picks a state, then clicks Search. That click runs two independent lookups: <code>saveCity()</code> calls the OpenWeatherMap API for current conditions and a 4-day forecast, and <code>setState()</code> calls the CollectAPI gas price API for that state's average gas, mid-grade, premium, and diesel prices. Both results are rendered into the page and appended to a "Previous Searches" list backed by <code>localStorage</code>, so history survives a page refresh. Failed lookups (bad city name, network error, API error) are caught and shown inline instead of failing silently. Soon coming feature is to also see local hotels and restaurants.</p>
+<p>API keys live in <code>assets/config.js</code>, which is gitignored — copy <code>assets/config.example.js</code> to <code>assets/config.js</code> and fill in your own keys to run this locally.</p>
 
 ## Webpage
 
